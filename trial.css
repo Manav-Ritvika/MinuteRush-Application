@@ -1,0 +1,233 @@
+body {
+  background: linear-gradient(135deg, #d4f1f4 0%, #75e6da 100%); /* Baby Blue to Blue Green */
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+  color: #05445e; /* Navy Blue */
+}
+
+.dark-mode {
+  background-color: #05445e; /* Navy Blue */
+  color: #d4f1f4; /* Baby Blue */
+}
+
+.dark-mode .bg-light,
+.dark-mode .bg-white {
+  background-color: #189ab4 !important; /* Blue Grotto */
+}
+
+.dark-mode .navbar,
+.dark-mode .navbar-light {
+  background-color: #05445e !important; /* Navy Blue */
+}
+
+.dark-mode .form-control,
+.dark-mode .form-select {
+  background-color: #189ab4; /* Blue Grotto */
+  color: #d4f1f4; /* Baby Blue */
+  border-color: #75e6da; /* Blue Green */
+}
+
+.dark-mode .form-control::placeholder {
+  color: #d4f1f488;
+}
+
+.dark-mode .btn-primary {
+  background-color: #75e6da; /* Blue Green */
+  border-color: #75e6da;
+  color: #05445e; /* Navy Blue */
+}
+
+.dark-mode .btn-primary:hover {
+  background-color: #189ab4; /* Blue Grotto */
+  border-color: #189ab4;
+  color: #ffffff;
+}
+
+.dark-mode .btn-secondary {
+  background-color: #189ab4; /* Blue Grotto */
+  border-color: #189ab4;
+  color: #ffffff;
+}
+
+.dark-mode .alert {
+  background-color: #189ab4; /* Blue Grotto */
+  border-color: #75e6da; /* Blue Green */
+  color: #d4f1f4; /* Baby Blue */
+}
+
+.dark-mode .list-unstyled li {
+  color: #d4f1f4; /* Baby Blue */
+}
+
+.dark-mode #map {
+  border: 1px solid #75e6da; /* Blue Green */
+}
+
+.card {
+  border-radius: 1rem;
+  border: none;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.08);
+  background-color: #ffffff;
+  color: #05445e; /* Navy Blue */
+}
+
+.dark-mode .card {
+  background-color: #189ab4; /* Blue Grotto */
+  box-shadow: 0 0.5rem 1rem rgba(255, 255, 255, 0.05);
+  color: #d4f1f4; /* Baby Blue */
+}
+
+.navbar-brand {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #75e6da; /* Blue Green */
+}
+
+.navbar-brand:hover {
+  color: #189ab4; /* Blue Grotto */
+}
+
+.navbar {
+  background: linear-gradient(45deg, #05445e, #189ab4); /* Navy Blue to Blue Grotto */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-light .navbar-nav .nav-link {
+  color: #d4f1f4; /* Baby Blue */
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link.active {
+  color: #75e6da !important;  /* Your Blue-Green theme */
+  border-bottom: 2px solid #75e6da;
+  font-weight: bold;
+}
+
+.navbar-nav .nav-link {
+  transition: all 0.3s ease;
+}
+
+
+.btn-primary {
+  background-color: #75e6da; /* Blue Green */
+  border-color: #75e6da;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(117, 230, 218, 0.3); /* softened Blue Green */
+  transition: background-color 0.3s ease, color 0.3s ease;
+  color: #05445e; /* Navy Blue */
+}
+
+.btn-primary:hover {
+  background-color: #189ab4; /* Blue Grotto */
+  border-color: #189ab4;
+  color: #ffffff;
+}
+
+.btn-secondary {
+  background-color: #189ab4; /* Blue Grotto */
+  border-color: #189ab4;
+  font-weight: 600;
+  color: #ffffff;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background-color: #75e6da; /* Blue Green */
+  color: #05445e; /* Navy Blue */
+}
+
+.btn-group-centered {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+main > div {
+  background: #FFFFFF;
+  border-radius: 1rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  padding: 2rem 2.5rem;
+  color: #05445e; /* Navy Blue */
+}
+
+.dark-mode main > div {
+  background: #189ab4; /* Blue Grotto */
+  color: #d4f1f4; /* Baby Blue */
+}
+
+.form-control {
+  border-radius: 0.5rem;
+  border: 1.5px solid #75e6da; /* Blue Green */
+  transition: border-color 0.3s ease;
+  background-color: #FFFFFF;
+  color: #05445e; /* Navy Blue */
+}
+
+.form-control:focus {
+  border-color: #189ab4; /* Blue Grotto */
+  box-shadow: 0 0 8px rgba(24, 154, 180, 0.4);
+  background-color: #ffffff;
+  color: #05445e;
+}
+
+.dark-mode .form-control:focus {
+  background-color: #05445e; /* Navy Blue */
+  border-color: #189ab4; /* Blue Grotto */
+}
+
+.alert {
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 8px rgba(117, 230, 218, 0.15);
+  background-color: #d4f1f4; /* Baby Blue */
+  color: #05445e; /* Navy Blue */
+  border: 1px solid #75e6da; /* Blue Green */
+}
+
+#map {
+  height: 300px;
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 2px solid #75e6da; /* Blue Green */
+  box-shadow: 0 6px 15px rgba(117, 230, 218, 0.3);
+  margin-top: 20px;
+}
+
+aside > div {
+  background: linear-gradient(135deg, #189ab4, #75e6da); /* Blue Grotto to Blue Green */
+  padding: 1.25rem 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 6px 15px rgba(24, 154, 180, 0.4);
+  color: #ffffff;
+}
+
+aside > div h5 {
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+aside > div p,
+aside > div ul {
+  margin-bottom: 0;
+  color: #ffffff;
+}
+
+#recentRoutes li {
+  padding: 6px 0;
+  border-bottom: 1px solid #75e6da; /* Blue Green */
+  font-weight: 600;
+  color: #ffffff;
+}
+
+#recentRoutes li:last-child {
+  border-bottom: none;
+}
+
+@media (max-width: 768px) {
+  main {
+    margin-bottom: 2rem;
+  }
+  aside {
+    margin-bottom: 2rem;
+  }
+}

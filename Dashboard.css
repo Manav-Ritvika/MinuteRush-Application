@@ -1,0 +1,111 @@
+
+      /* Container for Save Route form, centered with max-width */
+    .save-route-wrapper {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 1rem;
+    }
+
+    /* Save route form styling */
+    .save-route-form {
+      width: 100%;
+      max-width: 400px;
+    }
+
+    .save-route-form button {
+      width: 100%;
+    }
+
+    /* Recent Routes list styles */
+    #recentRoutes {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    #recentRoutes li {
+      color: #000000;
+      border: 1px solid #dee2e6;
+      border-radius: 8px;
+      padding: 10px 12px;
+      margin-bottom: 10px;
+      background-color: #464646;
+      transition: background-color 0.3s ease, box-shadow 0.3s ease;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      
+    }
+
+    #recentRoutes li:hover {
+      background-color: #495057;
+      color: #ffffff;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Link styling inside recent routes */
+    .recent-route-link {
+      font-weight: 600;
+      color: #f8f9fa;
+      text-decoration: none;
+      flex-grow: 1;
+      text-align: left;
+      padding-right: 10px;
+      border: none;
+      background: none;
+      margin-left: auto; /* Push to right */
+    }
+
+    .recent-route-link:hover {
+      color: #ffc107;
+      cursor: pointer;
+      text-decoration: underline;
+    }
+
+    /* Style for delete button */
+    #recentRoutes button.btn-danger {
+    font-size: 0.9rem;
+    padding: 2px 8px;
+    line-height: 1;
+    height: 32px;
+    margin-left: auto; /* Push to right */
+    }
+
+    /* Dark mode support */
+    @media (prefers-color-scheme: dark) {
+      body {
+        background-color: #121212;
+        color: #e0e0e0;
+      }
+
+      #recentRoutes li {
+        background: #2c2f33;
+        border-color: #444;
+        color: #ddd;
+      }
+
+      .recent-route-link {
+        color: #66b3ff;
+      }
+
+      .recent-route-link:hover {
+        color: #3399ff;
+      }
+    }
+
+    /* Swap button animation */
+    .swap-animate {
+      animation: swapBounce 0.3s ease-in-out;
+    }
+
+    @keyframes swapBounce {
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-5px);
+      }
+    }
+ 
